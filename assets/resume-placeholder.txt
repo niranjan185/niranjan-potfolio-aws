@@ -1,0 +1,9 @@
+RESUME PLACEHOLDER
+
+Please replace this file with your actual resume PDF.
+
+Rename your resume file to: resume.pdf
+
+The download link in the portfolio is pointing to: assets/resume.pdf
+
+Make sure your resume PDF is placed in the assets folder with the exact name "resume.pdf"
